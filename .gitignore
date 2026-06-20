@@ -1,0 +1,25 @@
+# Dependency directories
+node_modules/
+
+# Database files
+backend/database.sqlite
+backend/inventory.db
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+
+# Uploaded files
+backend/uploads/
+
+# Environment variables
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
